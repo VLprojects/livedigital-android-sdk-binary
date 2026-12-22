@@ -49,11 +49,6 @@ android {
         )
         buildConfigField(
             "String",
-            "LOAD_BALANCER_BASE_URL",
-            resolveSecret("loadBalancerBaseUrl", "LOAD_BALANCER_BASE_URL").asBuildConfigString()
-        )
-        buildConfigField(
-            "String",
             "DEVICES_API_KEY",
             resolveSecret("devicesApiKey", "DEVICES_API_KEY").asBuildConfigString()
         )

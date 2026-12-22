@@ -75,11 +75,11 @@ import space.livedigital.example.ui.components.peer.RemotePeerComponent
 import space.livedigital.example.ui.extensions.crop
 import space.livedigital.example.ui.extensions.gradientBackground
 import space.livedigital.example.ui.theme.AppTheme
-import space.livedigital.sdk.channel.ChannelSessionStatus
-import space.livedigital.sdk.data.entities.MediaLabel
-import space.livedigital.sdk.data.entities.Peer
+import space.livedigital.sdk.channel.entities.ChannelSessionStatus
+import space.livedigital.sdk.media.entities.MediaLabel
+import space.livedigital.sdk.peer.entities.Peer
 import space.livedigital.sdk.media.video.VideoSource
-import space.livedigital.sdk.view.PeerView
+import space.livedigital.sdk.render.PeerView
 import kotlin.time.Duration
 
 @Composable

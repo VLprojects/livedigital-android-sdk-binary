@@ -13,7 +13,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.viewinterop.AndroidView
 import space.livedigital.example.ui.screens.PeerVideoContentType
 import space.livedigital.example.ui.screens.PeerWithMediaContentType
-import space.livedigital.sdk.view.PeerView
+import space.livedigital.sdk.render.PeerView
 
 @Composable
 fun RemotePeerComponent(

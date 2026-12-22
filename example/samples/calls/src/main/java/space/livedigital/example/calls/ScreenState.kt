@@ -2,10 +2,10 @@ package space.livedigital.example.calls
 
 import space.livedigital.example.calls.entities.CallState
 import space.livedigital.example.calls.entities.GeneralCallEndpoint
-import space.livedigital.sdk.channel.ChannelSessionStatus
-import space.livedigital.sdk.data.entities.Peer
+import space.livedigital.sdk.channel.entities.ChannelSessionStatus
+import space.livedigital.sdk.peer.entities.Peer
 import space.livedigital.sdk.media.audio.AudioSource
-import space.livedigital.sdk.media.video.CameraPosition
+import space.livedigital.sdk.media.video.entities.CameraPosition
 import space.livedigital.sdk.media.video.VideoSource
 import kotlin.time.Duration
 import kotlin.time.TimeMark

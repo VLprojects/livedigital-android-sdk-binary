@@ -19,7 +19,7 @@
             tools:itemCount="4"
             tools:listitem="@layout/item_remote_peer" />
 
-        <space.livedigital.sdk.view.PeerView
+        <space.livedigital.sdk.render.PeerView
             android:id="@+id/local_peer_view"
             android:layout_width="110dp"
             android:layout_height="200dp"

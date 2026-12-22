@@ -48,10 +48,10 @@ import space.livedigital.example.ui.components.buttons.ButtonComponent
 import space.livedigital.example.ui.components.containers.ContainerComponent
 import space.livedigital.example.ui.extensions.gradientBackground
 import space.livedigital.example.ui.theme.AppTheme
-import space.livedigital.sdk.data.entities.MediaLabel
-import space.livedigital.sdk.data.entities.Peer
+import space.livedigital.sdk.media.entities.MediaLabel
+import space.livedigital.sdk.peer.entities.Peer
 import space.livedigital.sdk.media.video.VideoSource
-import space.livedigital.sdk.view.PeerView
+import space.livedigital.sdk.render.PeerView
 import kotlin.time.Duration
 
 @Composable

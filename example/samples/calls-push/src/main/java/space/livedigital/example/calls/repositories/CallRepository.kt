@@ -154,7 +154,6 @@ class CallRepository private constructor() : KoinComponent {
         scope.launch {
             val engine = get<LiveDigitalEngine> {
                 parametersOf(
-                    BuildConfig.LOAD_BALANCER_BASE_URL,
                     BuildConfig.SIGNALING_API_BASE_URL
                 )
             }

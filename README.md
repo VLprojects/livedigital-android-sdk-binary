@@ -37,7 +37,6 @@ The SDK uses the following dependencies:
 | Retrofit | `com.squareup.retrofit2:retrofit` | 2.11.0 |
 | Retrofit Serialization Converter | `com.squareup.retrofit2:converter-kotlinx-serialization` | 2.11.0 |
 | OkHttp3 Logging Interceptor | `com.squareup.okhttp3:logging-interceptor` | 4.12.0 |
-| Socket.IO Client | `io.socket:socket.io-client` | 2.1.2 |
 | ML Kit Segmentation Selfie | `com.google.mlkit:segmentation-selfie` | 16.0.0-beta6 |
 | Protobuf Kotlin Lite | `com.google.protobuf:protobuf-kotlin-lite` | 4.33.3 |
 
@@ -61,9 +60,11 @@ dependencyResolutionManagement {
 
 ```
 dependencies {
-    implementation("com.github.vlprojects:livedigital-android-sdk:1.9.0")
+    implementation("com.github.vlprojects:livedigital-android-sdk:1.10.0")
 }
 ```
+
+Upgrading from 1.9.0 requires code changes, see the [migration guide](https://docs.livedigital.space/docs/android-sdk/migration-1-10-0).
 
 ## Integration example and demo
 

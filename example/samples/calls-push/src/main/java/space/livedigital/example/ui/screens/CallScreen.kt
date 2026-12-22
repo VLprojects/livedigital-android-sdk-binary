@@ -56,7 +56,7 @@ import space.livedigital.example.ui.components.containers.ContainerComponent
 import space.livedigital.example.ui.extensions.crop
 import space.livedigital.example.ui.extensions.gradientBackground
 import space.livedigital.example.ui.theme.AppTheme
-import space.livedigital.sdk.channel.ChannelSessionStatus
+import space.livedigital.sdk.channel.entities.ChannelSessionStatus
 import kotlin.time.Duration
 
 @Composable

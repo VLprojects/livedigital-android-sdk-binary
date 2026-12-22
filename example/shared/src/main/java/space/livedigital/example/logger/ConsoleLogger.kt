@@ -1,8 +1,8 @@
 package space.livedigital.example.logger
 
 import android.util.Log
-import space.livedigital.sdk.debug.logger.Level
-import space.livedigital.sdk.debug.logger.Logger
+import space.livedigital.sdk.core.logging.Level
+import space.livedigital.sdk.core.logging.Logger
 
 object ConsoleLogger : Logger {
     private const val LOG_PREFIX = "LD_SDK_"

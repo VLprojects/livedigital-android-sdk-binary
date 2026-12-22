@@ -5,9 +5,9 @@ import android.view.View
 import androidx.core.view.isInvisible
 import androidx.recyclerview.widget.RecyclerView
 import space.livedigital.example.databinding.ItemRemotePeerBinding
-import space.livedigital.sdk.data.entities.MediaLabel
-import space.livedigital.sdk.view.PeerView
-import space.livedigital.sdk.view.VideoRenderer
+import space.livedigital.sdk.media.entities.MediaLabel
+import space.livedigital.sdk.render.PeerView
+import space.livedigital.sdk.render.VideoRenderer
 
 internal class RemotePeerViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
     private val binding = ItemRemotePeerBinding.bind(itemView)

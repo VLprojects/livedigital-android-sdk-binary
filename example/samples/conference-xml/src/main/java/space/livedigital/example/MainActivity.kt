@@ -24,11 +24,11 @@ import com.sequenia.permissionchecker.registerPermissionChecker
 import kotlinx.coroutines.launch
 import org.koin.androidx.viewmodel.ext.android.viewModel
 import space.livedigital.example.databinding.ActivityMainBinding
-import space.livedigital.sdk.data.entities.MediaLabel
-import space.livedigital.sdk.data.entities.Peer
-import space.livedigital.sdk.media.video.CameraPosition
-import space.livedigital.sdk.view.PeerView
-import space.livedigital.sdk.view.VideoRenderer
+import space.livedigital.sdk.media.entities.MediaLabel
+import space.livedigital.sdk.peer.entities.Peer
+import space.livedigital.sdk.media.video.entities.CameraPosition
+import space.livedigital.sdk.render.PeerView
+import space.livedigital.sdk.render.VideoRenderer
 
 // To check example, you can use link in browser:
 // https://edu.livedigital.space/room/q3_5V3uwik

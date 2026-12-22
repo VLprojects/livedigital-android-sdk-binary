@@ -27,25 +27,25 @@ import space.livedigital.example.calls.repositories.HasContactResult
 import space.livedigital.example.calls.utils.OutboundCallTokenGenerator
 import space.livedigital.sdk.Failure
 import space.livedigital.sdk.Success
-import space.livedigital.sdk.channel.ChannelError
+import space.livedigital.sdk.channel.entities.ChannelError
 import space.livedigital.sdk.channel.ChannelSession
 import space.livedigital.sdk.channel.ChannelSessionDelegate
-import space.livedigital.sdk.channel.ChannelSessionStatus
-import space.livedigital.sdk.data.entities.ActivityConfirmationData
-import space.livedigital.sdk.data.entities.CustomEvent
-import space.livedigital.sdk.data.entities.DominantSpeaker
-import space.livedigital.sdk.data.entities.MediaLabel
-import space.livedigital.sdk.data.entities.Peer
-import space.livedigital.sdk.data.entities.PeerId
-import space.livedigital.sdk.data.entities.PeerVolume
-import space.livedigital.sdk.data.entities.StockChannelSessionParams
-import space.livedigital.sdk.data.entities.channel_state_consistency.ChannelStateConsistencyIssue
+import space.livedigital.sdk.channel.entities.ChannelSessionStatus
+import space.livedigital.sdk.channel.entities.ActivityConfirmationData
+import space.livedigital.sdk.channel.entities.CustomEvent
+import space.livedigital.sdk.peer.entities.DominantSpeaker
+import space.livedigital.sdk.media.entities.MediaLabel
+import space.livedigital.sdk.peer.entities.Peer
+import space.livedigital.sdk.identity.PeerId
+import space.livedigital.sdk.peer.entities.PeerVolume
+import space.livedigital.sdk.channel.entities.StockChannelSessionParams
+import space.livedigital.sdk.channel.consistency.entities.ChannelStateConsistencyIssue
 import space.livedigital.sdk.engine.LiveDigitalEngine
 import space.livedigital.sdk.engine.LiveDigitalEngineDelegate
 import space.livedigital.sdk.engine.LiveDigitalEngineDestroyDelegate
-import space.livedigital.sdk.engine.LiveDigitalEngineError
-import space.livedigital.sdk.media.MediaSourceId
-import space.livedigital.sdk.media.audio.AudioCodec
+import space.livedigital.sdk.engine.entities.LiveDigitalEngineError
+import space.livedigital.sdk.identity.MediaSourceId
+import space.livedigital.sdk.media.audio.entities.AudioCodec
 import kotlin.time.Duration
 import kotlin.time.Duration.Companion.seconds
 
@@ -226,7 +226,6 @@ class CallViewModel(
 
     private fun getLiveDigitalEngine(): LiveDigitalEngine = get<LiveDigitalEngine> {
         parametersOf(
-            BuildConfig.LOAD_BALANCER_BASE_URL,
             BuildConfig.SIGNALING_API_BASE_URL
         )
     }

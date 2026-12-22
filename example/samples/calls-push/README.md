@@ -71,7 +71,6 @@ configured through five values surfaced as `BuildConfig` fields:
 |--------------------------|--------------------------|--------------------------|---------------------------------------------------------------------|
 | `DEVICES_BASE_URL`       | `devicesBaseUrl`         | `DEVICES_BASE_URL`       | Devices API base URL (register/unregister device)                   |
 | `DEVICES_API_KEY`        | `devicesApiKey`          | `DEVICES_API_KEY`        | Devices API key; its `tenantId` prefix is reused in outbound tokens |
-| `LOAD_BALANCER_BASE_URL` | `loadBalancerBaseUrl`    | `LOAD_BALANCER_BASE_URL` | engine load-balancer endpoint                                       |
 | `SIGNALING_API_BASE_URL` | `signalingApiBaseUrl`    | `SIGNALING_API_BASE_URL` | signaling API endpoint                                              |
 | `SIGNALING_TOKEN_KEY`    | `signalingTokenKey`      | `SIGNALING_TOKEN_KEY`    | HMAC secret used to sign locally-minted outbound tokens             |
 
